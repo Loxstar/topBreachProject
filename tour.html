@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Tour dates for The Breach World Tour on an unofficial twenty øne piløts fan site.">
+    <title>Tour Dates — twenty øne piløts</title>
+    <link rel="icon" href="media/images/topIcon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;700&family=Rock+Salt&family=Space+Mono&display=swap">
+    <link rel="stylesheet" href="css/tour.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="js/site.js" defer></script>
+</head>
+
+<body id="things">
+    <header>
+        <nav class="nav-bar">
+            <img src="media/images/topIcon.jpg" class="icon" alt="twenty øne piløts logo">
+            <ul>
+                <li><a href="index.html" class="glitch-text" data-text="HOME">HOME</a></li>
+                <li><a href="tour.html" class="glitch-text" data-text="TOUR" aria-current="page">TOUR</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Live Concert Banner -->
+    <div class="tour-hero-banner">
+        <video autoplay loop muted playsinline class="hero-video-bg" aria-hidden="true">
+            <source src="media/video/topClip.mp4" type="video/mp4">
+        </video>
+        <!-- Dark Mask for White Font Readability -->
+        <div class="hero-overlay-darkness"></div>
+        <div class="hero-title-group">
+            <h1 class="glitch-text glitch-auto" data-text="THE BREACH WORLD TOUR">THE BREACH WORLD TOUR</h1>
+            <p class="hero-subtitle">CYCLE TRANSMISSION OVERRIDE THE PERIMETER</p>
+        </div>
+    </div>
+
+    <!-- Concert Image Gallery (hover a card to reveal a second photo) -->
+    <section class="tour-gallery-section">
+        <h2 class="section-title-accent">LIVE INTERCEPTIONS</h2>
+        <div class="image-gallery-grid">
+            <div class="gallery-card glitch-img-container" tabindex="0" role="button" aria-pressed="false" aria-label="Swap photo: Josh Dun">
+                <img src="media/images/bwJosh.png" alt="Josh Dun, black and white" class="gallery-photo"
+                    loading="lazy">
+                <img src="media/images/torchbearer.jpeg" class="img-hover" alt="Josh as the Torchbearer"
+                    loading="lazy">
+                <div class="card-caption">STAGE GRID 01 OVERRIDE</div>
+            </div>
+            <div class="gallery-card glitch-img-container" tabindex="0" role="button" aria-pressed="false" aria-label="Swap photo: arena crowd">
+                <img src="media/images/pilots03.png" alt="Arena crowd at a show" class="gallery-photo"
+                    loading="lazy">
+                <img src="media/images/torchbearerAndClancy.jpeg" class="img-hover" alt="The Torchbearer and Clancy"
+                    loading="lazy">
+                <div class="card-caption">SECTOR PIT CONFETTI EXTRACTION</div>
+            </div>
+            <div class="gallery-card glitch-img-container" tabindex="0" role="button" aria-pressed="false" aria-label="Swap photo: Tyler Joseph">
+                <img src="media/images/bwTyler.png" alt="Tyler Joseph, black and white" class="gallery-photo"
+                    loading="lazy">
+                <img src="media/images/novaBishop.jpeg" class="img-hover" alt="Nova Bishop" loading="lazy">
+                <div class="card-caption">TRANSMISSION RECEPTOR LIVE BEAT</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Dates and Tickets.
+         data-date (YYYY-MM-DD) lets site.js mark past shows automatically. -->
+    <main class="tour-dates-container">
+        <h2 class="vertical">UPCOMING TRANSMISSIONS</h2>
+        <div class="ticket-grid">
+            <div class="ticket-header" aria-hidden="true">
+                <div>LOCATION TIMEFRAME</div>
+                <div>VENUE STATION</div>
+                <div class="text-right">ACCESS STATUS</div>
+            </div>
+
+            <div class="ticket-row" data-date="2026-10-17">
+                <div class="date-info"><span class="day">OCT 17, 2026</span> <span class="city">COLUMBUS, OH</span></div>
+                <div class="venue-info">OHIO STADIUM (HOMETOWN RETURN)</div>
+                <div class="action-cell"><span class="ticket-btn sold-out">TRANSMISSION FULL</span></div>
+            </div>
+
+            <div class="ticket-row" data-date="2026-11-04">
+                <div class="date-info"><span class="day">NOV 04, 2026</span> <span class="city">LOS ANGELES, CA</span></div>
+                <div class="venue-info">CRYPTO.COM ARENA</div>
+                <div class="action-cell"><a href="https://www.twentyonepilots.com" target="_blank"
+                        rel="noopener noreferrer" class="ticket-btn purchase">SECURE ENTRY</a></div>
+            </div>
+
+            <div class="ticket-row" data-date="2026-11-12">
+                <div class="date-info"><span class="day">NOV 12, 2026</span> <span class="city">CHICAGO, IL</span></div>
+                <div class="venue-info">UNITED CENTER</div>
+                <div class="action-cell"><a href="https://www.twentyonepilots.com" target="_blank"
+                        rel="noopener noreferrer" class="ticket-btn purchase">SECURE ENTRY</a></div>
+            </div>
+
+            <div class="ticket-row" data-date="2026-12-01">
+                <div class="date-info"><span class="day">DEC 01, 2026</span> <span class="city">LONDON, UK</span></div>
+                <div class="venue-info">THE O2 ARENA</div>
+                <div class="action-cell"><span class="ticket-btn sold-out">TRANSMISSION FULL</span></div>
+            </div>
+
+            <div class="ticket-row" data-date="2026-12-08">
+                <div class="date-info"><span class="day">DEC 08, 2026</span> <span class="city">PARIS, FR</span></div>
+                <div class="venue-info">ACCOR ARENA</div>
+                <div class="action-cell"><a href="https://www.twentyonepilots.com" target="_blank"
+                        rel="noopener noreferrer" class="ticket-btn purchase">SECURE ENTRY</a></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Registration Form -->
+    <section class="vip-registration-section">
+        <div class="vip-form-wrapper">
+            <div class="terminal-header"><span class="terminal-status-glow" aria-hidden="true"></span>
+                AUTHENTICATING CLIQUE NETWORK RECEPTOR</div>
+            <h2>JOIN THE BREACH PERIMETER</h2>
+            <p class="form-desc">Provide your global grid coordinates below. Unauthorized updates, local tour
+                transmission signals, and early access clearance forms will be pushed directly to your proxy inbox.</p>
+
+            <!-- NOTE: this form doesn't send data anywhere yet (see site.js) -->
+            <form class="vip-terminal-form">
+                <div class="form-grid">
+                    <div class="input-container">
+                        <input type="text" id="fan-name" name="name" required placeholder=" " autocomplete="name">
+                        <label for="fan-name">IDENTIFIER (YOUR NAME)</label>
+                    </div>
+                    <div class="input-container">
+                        <input type="email" id="fan-email" name="email" required placeholder=" "
+                            autocomplete="email">
+                        <label for="fan-email">PROXY PATHWAY (EMAIL ADDRESS)</label>
+                    </div>
+                </div>
+                <div class="checkbox-container">
+                    <input type="checkbox" id="lore-consent" required>
+                    <label for="lore-consent">I confirm that I am a part of the fracture and consent to receiving
+                        unencrypted transmissions from Trench.</label>
+                </div>
+                <button type="submit" class="terminal-submit-btn">OVERRIDE PERIMETER</button>
+            </form>
+
+            <div id="form-success-screen" class="terminal-success-message hidden" role="status" tabindex="-1">
+                <div class="success-alert">ACCESS GRANTED. FRACTURE CONFIRMED.</div>
+                <p>Your pathway coordinates have been recorded in the regional ledger. Watch for fluctuation frequencies
+                    in your proxy inbox. Do not look back toward Dema.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p class="signal-hint" aria-hidden="true">SIGNAL FRAGMENT: B _ _ _ _ H · TYPE IT · OR TAP THE MARK ×5</p>
+        <div class="socials">
+            <a data-track="youtube-ftr" target="_blank" rel="noopener noreferrer"
+                href="https://www.youtube.com/@twentyonepilots" class="youtube">YouTube</a>
+            <a data-track="instagram-ftr" target="_blank" rel="noopener noreferrer"
+                href="https://www.instagram.com/twentyonepilots" class="instagram">Instagram</a>
+            <a data-track="twitter-ftr" target="_blank" rel="noopener noreferrer" href="https://x.com/twentyonepilots"
+                class="twitter">X (Twitter)</a>
+            <a data-track="facebook-ftr" target="_blank" rel="noopener noreferrer"
+                href="https://www.facebook.com/twentyonepilots" class="facebook">Facebook</a>
+            <a data-track="tiktok-ftr" target="_blank" rel="noopener noreferrer"
+                href="https://www.tiktok.com/@twentyonepilots" class="tiktok">TikTok</a>
+        </div>
+        <div class="copyright">
+            <p>Unofficial fan site · Not affiliated with twenty øne piløts or Fueled by Ramen</p>
+        </div>
+    </footer>
+
+    <!-- Secret Modal Overlay Panel (type "breach" to open) -->
+    <div id="clancy-easter-egg" class="easter-overlay hidden" role="dialog" aria-modal="true"
+        aria-labelledby="easter-title">
+        <button type="button" class="easter-close-btn">&times; CLOSE TRANSMISSION</button>
+        <div class="clancy-letter-wrapper">
+            <div class="dema-stamp">RESTRICTED - ARCHIVE 012-B</div>
+            <h2 id="easter-title">UNAUTHORIZED ACCESS DETECTED</h2>
+            <p class="letter-date">Transmitted from Trench</p>
+            <div class="letter-body">
+                <p>They think they have contained the spill. They think the walls of Dema can hold what we built out
+                    here in the dark. But the seals are cracked. The foundation is shifting beneath their feet.</p>
+                <p>Tyler knows what happens when the contract is signed. Josh is already at the perimeter. If you are
+                    reading this, you are part of the fracture. Do not let them fix the line. The breach has begun.</p>
+                <div class="clancy-signature">| - / <br><span>Clancy</span></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
